@@ -5,8 +5,8 @@
   "description": "Deterministic cognitive infrastructure for LLM collaboration.",
   "type": "module",
   "scripts": {
-    "validate": "node scripts/validate-dexspine.mjs"
+    "validate": "node scripts/validate-dexspine.mjs",
+    "test": "node --test \"test/**/*.test.mjs\""
   },
   "license": "AGPL-3.0-or-later"
 }
-
