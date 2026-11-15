@@ -1,0 +1,6 @@
+# Layer 8 clearances for the public-push check: <class> <place> <journal reference>.
+# Each line is a hit the owner decided may stay; the owner's yes is in the owner's journal.
+commit-address commit fbcd0a8 J157
+commit-address commit 17b46ad J157
+commit-address commit 9f5fe6a J157
+commit-address commit 272e248 J157
