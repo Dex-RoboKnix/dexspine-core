@@ -9,6 +9,8 @@ layer: L1
 
 Every vault [dex.md](https://github.com/Dex-RoboKnix/dex-md) builds takes its shape from this repo.
 
+<p align="center"><img src="docs/img/dexspine-114.png" alt="The DexSpine: 6 layers (Values, Principles, Policy, Process, Procedure, Pattern), each with 8 Plan, 3 MVE and 8 Execute nodes, 114 in all. Reading down answers how; reading up answers why." width="100%"></p>
+
 **Layer: L1**, the standard: it defines, and the L2 products (dex.md among them) follow it. Pre-1.0 · [AGPL-3.0-or-later](LICENSE)
 
 ## The idea
@@ -19,21 +21,15 @@ When a clear yes or no cannot be reached, the spine does not stop. It adds struc
 
 ## Architecture
 
-```mermaid
-flowchart TB
-  subgraph std["DexSpine standard: this repo, L1"]
-    filter["8:3:8 Dexfilter<br/>the same 19 points for any subject"]
-    corpus["dex/ corpus<br/>6 layers x 19 notes"]
-    parser["DEX838 parser<br/>src/dex838.js"]
-    filter --> corpus
-  end
-  dexmd["dex.md, L2<br/>the way in"]
-  vault["dex-vault/<br/>114 nodes, journal, Folio"]
-  corpus -- "base questions, pinned commit" --> dexmd
-  parser -- "engine module, pinned commit" --> dexmd
-  dexmd -- "builds and checks" --> vault
-```
-Readable: the filter defines the questions, the corpus writes them out for six layers, and the parser reads DEX838. dex.md takes the questions and the parser at pinned commits, builds a vault of 114 nodes from them, and checks every DEX838 line in the vault before acting on it.
+The DexSpine is one grid: **6 layers × 19 nodes = 114**. Every layer asks the same 19 points about its subject:
+
+- **8 Plan** questions: Definition, Purpose, Scope, Stakeholders, Success criteria, Dependencies, Constraints, Metrics.
+- **3 MVE** files: `va` (values), `hu` (the person's own words) and `llm` (the agent's code patterns).
+- **8 Execute** questions: Approach, Tools, Workflow, Artifacts, Validation, Rollback, Monitoring, Improvement.
+
+Reading down the layers answers *how*; reading up answers *why*. Policy (layer 3) is where most of the work happens in practice: it sits between a decision and its execution.
+
+How the code fits: this repo holds the filter, the corpus that writes the 19 points out for each layer, and the DEX838 parser (`src/dex838.js`). dex.md takes the questions and the parser at pinned commits, builds a vault of 114 nodes from them, and checks every DEX838 line in the vault before acting on it.
 
 ## The six layers
 
