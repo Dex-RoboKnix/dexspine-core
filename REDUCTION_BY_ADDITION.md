@@ -67,6 +67,41 @@ The 8:3:8 law provides the ultimate guarantee of system progress:
 
 Because a structured definition can always be produced, the DEX system can never deadlock. It always continues.
 
+## 8. The Decision Formula
+
+Reduction by addition is also a formula: the way an agent working on the spine reaches a decision. The nodes are treated as numbers, and the direction matters: the climb runs from Pattern up to Values, and the separation between the parts is what creates the questions.
+
+```
+8 + 3 + 8 = 19
+1 + 9     = 10
+1 + 0     = 1
+1
+```
+Readable: the 8 Plan, 3 MVE and 8 Execute points add up to 19; the 1 and the 9 of 19 add up to 10; the 1 and the 0 of 10 give 1; and that 1 is the solution.
+
+| Stage | Sum | What happens |
+|---|---|---|
+| The nodes | 8 + 3 + 8 = 19 | Each of the 19 points is compiled, reviewed and edited: created, read, updated or deleted. |
+| The decision | 1 + 9 = 10 | The node data that bears on the subject is compiled into one decision. |
+| The decision point | 1 + 0 = 1 | **1** is the human decision point, or the place where the agent must weigh more than one outcome. It is the value the reduction has created. **0** is everything else: the work, other requests and failed commands. It is filed, because it is still data, but it is not counted towards this output. |
+| The solution | 1 | The output the human accepts. |
+
+The formula runs once per subject. Working does not mean changing: the 19 and the 10 may be done freely, and only the 1 changes anything, on the human's word.
+
+## 9. Applied to Instructions Written for Agents
+
+A file that instructs an agent (whichever model or harness reads it) is a subject like any other. When an implementation of this standard rewrites such a file, it applies the formula, not a plain overwrite:
+
+```
+19  every instruction line in the file is reviewed against the 19 points: keep, change, merge or drop
+10  the review is compiled into one proposed file and a table of every change
+1+0 the human decides once; the 0, every line not carried, is filed first
+1   the file is written on the human's yes
+```
+Readable: review every line the file holds against the 19 points, turn that review into one proposed file with a list of changes, keep the original and every line that was not carried, and let the human make the one decision that writes it.
+
+Two guarantees follow. Nothing the human wrote is lost, because the original and the 0 are filed before the decision. And nothing is invented: a rule the human never gave appears only as a proposal in the change table.
+
 ---
 
 When binary fails, filter resolves. Always. This is the law.
