@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 Systematic analysis identifies Process as the **"Directed Acyclic Graph (DAG)"** of the DEX system. From a structural perspective, processes define the dependencies and the "Critical Path" for execution. By providing an optimal ordering of tasks (e.g., Spec -> Plan -> Execute), we reduce the total compute required and prevent "Blocking States" where an agent is waiting for a conceptual piece of information that hasn't been defined yet. Process is the "Optimization Algorithm" of the system.
 

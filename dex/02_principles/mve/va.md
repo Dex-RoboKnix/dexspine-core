@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The core value driving the Principles layer is **"Simplicity Through Constraint."** We believe that the best way to manage complexity is not by adding more rules, but by adding the *right* rules—constraints that naturally guide the system toward high-quality, irreducible outcomes. We value the "Elegance of Plain Text" (Markdown) and the "Power of Sequential Progress," believing that doing one thing well at a time is the only way to build a complex, stable foundation.
 

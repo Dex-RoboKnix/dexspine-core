@@ -24,7 +24,7 @@ When a clear yes or no cannot be reached, the spine does not stop. It adds struc
 The DexSpine is one grid: **6 layers × 19 nodes = 114**. Every layer asks the same 19 points about its subject:
 
 - **8 Plan** questions: Definition, Purpose, Scope, Stakeholders, Success criteria, Dependencies, Constraints, Metrics.
-- **3 MVE** files: `va` (values), `hu` (the person's own words) and `llm` (the agent's code patterns).
+- **3 MVE** (Minimum Viable Extraction) files: `va` (values), `hu` (the person's own words) and `llm` (the agent's code patterns).
 - **8 Execute** questions: Approach, Tools, Workflow, Artifacts, Validation, Rollback, Monitoring, Improvement.
 
 Reading down the layers answers *how*; reading up answers *why*. Policy (layer 3) is where most of the work happens in practice: it sits between a decision and its execution.

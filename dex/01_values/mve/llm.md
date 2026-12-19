@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 Systematic analysis identifies the Core Values as the "root node" in the DEX dependency tree. From a structural perspective, values act as the primary constraints that reduce the search space for all downstream decision-making. By making these values explicit and machine-parseable, we create a high-probability alignment path for autonomous agents. Pattern recognition reveals that systems with explicit value layers exhibit higher consistency and lower "purpose drift" over long-duration tasks.
 

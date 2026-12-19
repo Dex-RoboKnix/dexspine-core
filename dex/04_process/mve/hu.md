@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The Process layer is born from the human **"Frustration of Context Loss."** We have all experienced the pain of starting a project only to find that we've "lost the thread"—we've forgotten why we made certain decisions or where we were in the sequence. These experiences taught us that "Staged Building" is the only way to maintain a coherent narrative over a long-duration project. We value the "Map" because it's the only way we can find our way back to the center.
 

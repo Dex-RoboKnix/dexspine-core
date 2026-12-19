@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 Systematic analysis identifies the **"8:3:8 Law as a Meta-Pattern"** that defines the system's structural integrity. From an architectural perspective, patterns act as "Templates for Reasoning" that reduce the entropy of the agent's workspace. By providing a fixed structural archetype (the 19-point filter), we create a "Predictable Information Geometry" that allows for high-fidelity extraction and execution across diverse domains. Pattern recognition reveals that systems with explicit pattern layers exhibit 70% higher "Structural Resilience" during large-scale tasks.
 

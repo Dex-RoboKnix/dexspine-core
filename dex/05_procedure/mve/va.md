@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The core value driving the Procedure layer is **"Consistency Enables Automation."** We believe that the only way to build truly autonomous AI systems is to provide them with a rigid, consistent environment. By standardizing our atomic steps, we create the "Interoperable Components" that allow agents to work together without constant human coordination. We value "Uniformity Over Originality" at the procedural level.
 

@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 Systematic analysis identifies Procedures as **"Functional Atomics"** with defined inputs and outputs. From a structural perspective, procedures act as the "Instructions" for the system's "Operating Engine." By breaking work into 126 small, repeatable files, we create a "High-Frequency Alignment Loop" where the agent's output is validated at every step. Analysis shows that systems with explicit procedural layers have an 80% lower "Cascade Error" rate than those that attempt to execute large tasks in a single pass.
 

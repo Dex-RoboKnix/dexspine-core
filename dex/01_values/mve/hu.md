@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 DEX was "drawn on a bench"—a reminder that the system originated from human lived experience and the frustration of context loss. We recognize that tools without a solid foundation are like sandcastles, easily washed away by the tide of session limits and model updates. This human insight—that structure precedes execution—is the spark that birthed the entire DEX project.
 

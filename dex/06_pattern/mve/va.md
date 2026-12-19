@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The core value driving the Pattern layer is **"Patterns are Reusable Wisdom."** We believe that the best solutions to cognitive and architectural problems should be "Saved and Shared." We value the "Elegance of Repetition," believing that using the same proven shapes (like the 19-point filter) is the most efficient way to build a complex, stable system. Patterns are the "Structural Soul" of our infrastructure.
 

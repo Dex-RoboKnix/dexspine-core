@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 Systematic analysis identifies Policy as the **"Guardrail Layer"** that enables faster execution within safe boundaries. From a structural perspective, policies act as "Pre-Computed Decisions" that reduce the search space for autonomous agents. By providing a fixed set of "if-then" rules (e.g., "If rate-limited, switch to Flash"), we allow agents to handle routine contingencies without human intervention, significantly increasing the "System Throughput."
 

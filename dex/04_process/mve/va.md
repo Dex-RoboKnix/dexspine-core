@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The core value driving the Process layer is **"Process Prevents Waste."** We believe that a disciplined, staged approach to building is the only way to ensure quality and prevent costly rework. We value "Patience Over Haste," believing that the time spent on a solid spec and plan is returned many times over during execution. This value is the foundation of our "Concept Before Execution" mandate.
 

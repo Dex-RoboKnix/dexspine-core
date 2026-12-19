@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The core value driving the Policy layer is **"Human Authority is Non-Negotiable."** We believe that no matter how advanced an AI agent becomes, it must remain a tool that serves human ends. We value the "Veto" as the ultimate proof of system alignment. This belief mandates that our policies are designed to preserve human control, even at the cost of operational speed.
 

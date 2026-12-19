@@ -37,6 +37,6 @@ The Plan phase consists of 48 files (8 questions across 6 layers). Use the links
 
 ## Connections
 
-The Plan phase provides the conceptual foundation for the entire DEX system. It feeds directly into the **MVE Extraction** (to find the essence) and the **Execute Phase** (to define implementation). A complete Plan is required before execution can be considered validated.
+The Plan phase provides the conceptual foundation for the entire DEX system. It feeds directly into the **MVE** (Minimum Viable Extraction, to find the essence) and the **Execute Phase** (to define implementation). A complete Plan is required before execution can be considered validated.
 
 For the universal rules governing these questions, see [DEXFILTER.md](../DEXFILTER.md).

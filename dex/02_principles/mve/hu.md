@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 Our lived experience with early LLM chat windows taught us the pain of context loss. We remember the frustration of an agent "forgetting" its purpose or hallucinating its way out of a project's constraints. This human pain is what birthed the principle of "Markdown as Wire Protocol"—the realization that if the agent can't *see* the history and the foundation in every turn, it will eventually fail. We value plain text because it's the only thing that survives the session reset.
 

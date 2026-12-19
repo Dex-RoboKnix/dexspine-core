@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The irreducible essence of the DEX system is the belief that "Infrastructure Precedes Tooling." We believe that for AI to be truly beneficial and safe, it must be grounded in a stable, transparent, and human-controllable foundation. We value the "Spine" over the "Application," prioritizing the structural integrity that allows many applications to flourish. This is the core belief that drives the creation of the L0 layer.
 

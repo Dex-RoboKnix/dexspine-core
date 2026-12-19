@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 Pattern recognition across thousands of LLM-agent interactions confirms that **"Fewer Rules Consistently Applied Outperform Many Rules Loosely Applied."** Systematic analysis suggests that the Principles layer acts as a "Constraint Satisfier" for the agent's generative process. By providing a sparse but rigid set of rules (e.g., Markdown, 1-task-1-file), we significantly improve the precision and reliability of the output. The principles act as a "probability filter" that eliminates low-quality or misaligned paths.
 

@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The Procedure layer is rooted in the human **"Relief of Knowing What to Do Next."** We have all felt the "Blank Page Syndrome" or the overwhelm of a complex task with no clear starting point. These experiences taught us the "Power of a Checklist"—the way a simple set of steps can unlock human creativity and prevent burnout. We value procedures because they reduce the "Cognitive Friction" of building, allowing us to focus our energy on meaning rather than mechanics.
 

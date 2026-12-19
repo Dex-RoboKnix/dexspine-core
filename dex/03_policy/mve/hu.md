@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The Policy layer is rooted in the human experience of **"Being Overridden by Automation."** We have all felt the frustration of a system making a choice for us that was wrong, or a tool that changed its behavior without our consent. These experiences taught us the importance of the "Veto" and the "Undo." We recognize that human intuition often captures subtle nuances that automated logic gates miss, and our policies are designed to respect this qualitative "Layer 8" edge.
 

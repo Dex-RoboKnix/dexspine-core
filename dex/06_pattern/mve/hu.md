@@ -6,7 +6,7 @@
 
 ---
 
-## Minimum Viable Essence
+## Minimum Viable Extraction
 
 The Pattern layer is rooted in the human **"Recognition that the Same Questions Keep Working."** We remember the "Aha! Moment" when we realized that the same set of 8 plan questions that worked for a coding task also worked for clarifying a philosophical value. This discovery—that there are "Universal Shapes of Inquiry"—is the human spark that birthed the `dexfilter`. We value patterns because they represent the "Hard-Won Lessons" of our collaboration with AI.
 

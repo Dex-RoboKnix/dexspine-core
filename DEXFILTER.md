@@ -34,7 +34,7 @@ The Plan phase defines the "what" and "why" of the subject.
 
 ## 3. The Extractions (MVE)
 
-The Minimum Viable Essence (MVE) phase extracts the irreducible core through three lenses.
+The Minimum Viable Extraction (MVE) phase extracts the irreducible core through three lenses.
 
 | File | Type | Extraction Description |
 |------|------|------------------------|
@@ -76,7 +76,7 @@ To apply the dexfilter to a new subject:
 1. **Identify the Subject:** Define the boundary of what needs structure.
 2. **Invoke the Filter:** Stop binary decision-making.
 3. **Execute the Plan:** Answer the 8 plan questions.
-4. **Extract the Essence:** Define the 3 MVE components.
+4. **Make the extraction (MVE):** Define the 3 MVE components.
 5. **Define Execution:** Answer the 8 execute questions.
 
 **The Guarantee:** The filter never returns an undefined state. It never returns 0. It ALWAYS presents a 1—a structured, actionable definition that allows the system to continue.
